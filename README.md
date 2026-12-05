@@ -1,5 +1,7 @@
 # sparkplug-decoder-py
 
+[![ci](https://github.com/andrew-myers-collab/sparkplug-decoder-py/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/sparkplug-decoder-py/actions/workflows/ci.yml)
+
 ## Problem
 
 MQTT Sparkplug B payloads are binary Protocol Buffers messages. You cannot read a captured message without generated code, and session errors (data before birth, sequence gaps, unknown aliases) stay hidden. `spdecode` decodes Sparkplug B payload files to JSON with a hand-written protobuf wire decoder. It also checks a saved capture of messages for topic, birth and death order, sequence, and alias rules. It never connects to a broker.
