@@ -1,0 +1,17 @@
+SPB030 error  line 1  spBv1.0/STATE/DemoHost  STATE online is missing or not a Boolean
+SPB001 error  line 2  spBv1.0/DemoGroup/NFOO/Edge9  unknown message type "NFOO"
+SPB002 error  line 3  spBv1.0/DemoGroup/NBIRTH/SeqNode  NBIRTH seq 300 above 255
+SPB003 error  line 9  spBv1.0/DemoGroup/NDATA/GapNode  seq 6 expected 5
+SPB004 error  line 10  spBv1.0/DemoGroup/NBIRTH/NoBdSeq  NBIRTH has no bdSeq metric of type UInt64
+SPB005 error  line 11  spBv1.0/DemoGroup/NDATA/Ghost  NDATA before NBIRTH of node DemoGroup/Ghost
+SPB006 error  line 13  spBv1.0/DemoGroup/DDATA/DevNode/Ghost1  DDATA before DBIRTH of device Ghost1
+SPB007 error  line 15  spBv1.0/DemoGroup/NDATA/AliasNode  metric alias 9 not in NBIRTH
+SPB008 error  line 16  spBv1.0/DemoGroup/NBIRTH/DupNode  NBIRTH metrics "Line/Speed" and "Line/Count" share alias 3
+SPB009 error  line 18  spBv1.0/DemoGroup/NDATA/TypeNode  metric alias 3 datatype Float differs from NBIRTH datatype Double
+SPB010 error  line 20  spBv1.0/DemoGroup/NDATA/NoTsNode  NDATA has no timestamp
+SPB011 error  line 21  spBv1.0/DemoGroup/NBIRTH/NoRebirth  NBIRTH has no Node Control/Rebirth Boolean metric
+SPB012 error  line 23  spBv1.0/DemoGroup/NDATA/FitNode  metric alias 3: Double value in int_value
+SPB013 error  line 24  spBv1.0/DemoGroup/NDATA/TruncNode  offset 2: truncated
+SPB020 info   line 25  spBv1.0/DemoGroup/NBIRTH/ExtraNode  1 unknown fields
+SPB022 warning line 27  spBv1.0/DemoGroup/NDEATH/StaleNode  NDEATH bdSeq 4 differs from NBIRTH bdSeq 5; node stays online
+findings: 14 error, 1 warning, 1 info
